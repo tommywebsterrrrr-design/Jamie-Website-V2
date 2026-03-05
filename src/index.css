@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #FFEEC8;
+  --color-brand-accent: #FFEEC8;
+  --color-brand-bg: #1E1E1C;
+  --color-brand-text: #FFEEC8;
+
+  --font-primary: 'Monumentgrotesk', Arial, sans-serif;
+  --font-heading: 'Monumentgrotesk', Arial, sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-brand-bg);
+    color: var(--color-brand-text);
+    font-family: var(--font-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    /* Use 14px as base size to match branding requirements */
+    font-size: 14px;
+    overflow-x: hidden;
+  }
+
+  /* Hidden scrollbars for the cinematic slider feel */
+  ::-webkit-scrollbar {
+    display: none;
+  }
+
+  * {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+    font-size: 14px;
+    font-weight: 500;
+  }
+}
